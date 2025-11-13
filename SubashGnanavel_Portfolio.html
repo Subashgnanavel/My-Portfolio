@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subash Gnanavel — Data Analyst Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .data-cube { width: 160px; height: 160px; transform-style: preserve-3d; animation: spin 14s linear infinite; }
+    .cube-face { position: absolute; width: 160px; height: 160px; display:flex; align-items:center; justify-content:center; font-weight:700; color:white; border-radius:12px; }
+    .face1 { transform: rotateY(0deg) translateZ(80px); background: linear-gradient(135deg,#0ea5a4,#064e3b); }
+    .face2 { transform: rotateY(90deg) translateZ(80px); background: linear-gradient(135deg,#7c3aed,#a78bfa); }
+    .face3 { transform: rotateY(180deg) translateZ(80px); background: linear-gradient(135deg,#f97316,#f59e0b); }
+    .face4 { transform: rotateY(-90deg) translateZ(80px); background: linear-gradient(135deg,#ef4444,#dc2626); }
+    .face5 { transform: rotateX(90deg) translateZ(80px); background: linear-gradient(135deg,#06b6d4,#0891b2); }
+    .face6 { transform: rotateX(-90deg) translateZ(80px); background: linear-gradient(135deg,#10b981,#059669); }
+    @keyframes spin { 0% { transform: rotateX(0) rotateY(0);} 100% { transform: rotateX(360deg) rotateY(360deg);} }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700 text-slate-100 antialiased">
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <header class="flex items-center justify-between mb-10">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-slate-900 font-bold">SG</div>
+        <div>
+          <h1 class="text-xl font-semibold">Subash Gnanavel</h1>
+          <p class="text-sm text-slate-300">Entry-level Data Analyst • Data Management • Python • Power BI • MS Excel • Machine Learning</p>
+        </div>
+      </div>
+      <nav class="flex items-center gap-4 text-sm">
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#skills" class="hover:underline">Skills</a>
+        <a href="#achievements" class="hover:underline">Achievements</a>
+        <a href="#resume" class="hover:underline">Resume</a>
+        <a href="#contact" class="px-4 py-2 bg-emerald-500 text-slate-900 rounded-md font-semibold hover:opacity-95">Contact</a>
+      </nav>
+    </header>
+
+    <section class="grid md:grid-cols-2 gap-8 items-center mb-12">
+      <div class="flex items-center gap-6">
+        <img src="c:\Users\subas\OneDrive\Pictures\WhatsApp Image 2025-11-09 at 11.54.18_1b5d25ef.jpg" alt="Subash Gnanavel" class="w-32 h-32 rounded-full object-cover shadow-lg border-4 border-emerald-400" />
+        <div>
+          <h2 class="text-4xl font-extrabold leading-tight">Detail-oriented. Data-driven. Ready to contribute.</h2>
+          <p class="mt-4 text-slate-300">I am <strong>Subash</strong>, an entry-level data professional with a BE in Electronics & Communication (CGPA 8.8). I specialise in product data quality, EDA, dashboarding, and building reproducible analysis pipelines.</p>
+          <div class="mt-6 flex gap-4">
+            <a href="#projects" class="px-5 py-3 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-md font-semibold">Explore Projects</a>
+            <a href="#resume" class="px-5 py-3 border border-slate-600 rounded-md text-sm">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mb-12">
+      <h3 class="text-2xl font-semibold mb-6">My Projects</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-800/40 rounded-lg p-4 shadow">
+          <h4 class="text-lg font-bold">Sales Data Analysis</h4>
+          <p class="text-sm mt-2">Analyzed 10,000+ transactions, created interactive dashboards and KPIs for sales & profit drivers.</p>
+          <a href="https://github.com/Subashgnanavel/MS-Excel-assignments/blob/main/Superstores%20sales%20dataset%20for%202025.xlsx" target="_blank" class="text-emerald-400 text-sm mt-3 inline-block">View Data →</a>
+        </div>
+        <div class="bg-slate-800/40 rounded-lg p-4 shadow">
+          <h4 class="text-lg font-bold">Housing Data Analysis & Price Prediction</h4>
+          <p class="text-sm mt-2">Feature engineering like House Age and Price per Sqft; model evaluation using R² and MSE.</p>
+          <a href="https://github.com/Subashgnanavel/Python-Assignments/blob/main/HOUSING%20DATA%20ANALYSIS.pptx" target="_blank" class="text-emerald-400 text-sm mt-3 inline-block">View Case →</a>
+        </div>
+        <div class="bg-slate-800/40 rounded-lg p-4 shadow">
+          <h4 class="text-lg font-bold">Global Finance Data Analysis</h4>
+          <p class="text-sm mt-2">Time-series analysis and forecasting of financial KPIs; Power BI dashboards for decision support.</p>
+          <a href="https://github.com/Subashgnanavel" target="_blank" class="text-emerald-400 text-sm mt-3 inline-block">View GitHub →</a>
+        </div>
+      </div>
+
+      <div class="bg-slate-800/40 rounded-lg p-6 shadow mt-8">
+        <h4 class="text-lg font-bold">Integrating Battery Aging in the Optimization for Bidirectional Charging of Electric Vehicles</h4>
+        <p class="text-sm mt-2 text-slate-300">This final-year engineering project focuses on optimizing the bidirectional charging of electric vehicles (EVs) by integrating battery aging factors into the charging strategy. The model aims to balance energy cost reduction and battery lifespan improvement using data-driven algorithms and predictive control mechanisms. The project demonstrates how EV charging can be optimized not just for grid efficiency but also for sustainable battery usage, contributing to smarter energy management systems.</p>
+        <div class="mt-4 flex justify-center">
+          <img src="c:\Users\subas\OneDrive\Pictures\WhatsApp Image 2025-05-14 at 06.24.32_47c905f3.jpg" alt="Hardware Implementation of Bidirectional EV Charging System" class="rounded-lg shadow-lg border border-slate-600 w-full max-w-md" />
+        </div>
+        <p class="text-xs text-center text-slate-400 mt-2">Hardware Implementation of Bidirectional EV Charging System</p>
+        <a href="https://github.com/Subashgnanavel/final-year-project" target="_blank" class="text-emerald-400 text-sm mt-3 inline-block">View Project on GitHub →</a>
+      </div>
+    </section>
+
+    <section id="achievements" class="mb-12">
+      <h3 class="text-2xl font-semibold mb-6">Achievements & Certifications</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-slate-800/40 rounded-lg p-6 shadow">
+          <h4 class="text-lg font-bold mb-3">🏆 Achievements</h4>
+          <ul class="list-disc list-inside text-slate-300 text-sm space-y-1">
+            <li>2nd Prize — Best Project Award (2025, College Level)</li>
+            <li>2nd Prize — Smart India Hackathon Project (2024, College Level)</li>
+            <li>Event Organizer — College Events (2024)</li>
+            <li>3rd Prize — Presentation on Telecommunications (2023)</li>
+            <li>Class Representative — Department of ECE (2021)</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-800/40 rounded-lg p-6 shadow">
+          <h4 class="text-lg font-bold mb-3">🎓 Certifications</h4>
+          <ul class="list-disc list-inside text-slate-300 text-sm space-y-1">
+            <li>Full Stack Development — Consensus Academy</li>
+            <li>Embedded Systems — CIT College</li>
+            <li>Sensors Technology — GCT College</li>
+            <li>Data Structures — Consensus Academy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="mb-12">
+      <h3 class="text-2xl font-semibold mb-3">Resume</h3>
+      <a href="assets/SubashGnanavel_Resume.pdf" download class="px-4 py-2 bg-emerald-500 text-slate-900 rounded-md font-semibold">Download Resume (PDF)</a>
+    </section>
+
+    <section id="contact" class="mb-12 bg-slate-800/30 rounded-lg p-6">
+      <h3 class="text-2xl font-semibold mb-4">Get in touch</h3>
+      <p class="text-slate-300">I'm available for internships, entry-level data analyst roles, and freelance projects. Let's collaborate!</p>
+      <ul class="mt-4 text-sm text-slate-200 space-y-2">
+        <li>📍 Namakkal, Tamil Nadu</li>
+        <li>✉️ subashgnanavel10@gmail.com</li>
+        <li>🔗 <a href="https://www.linkedin.com/in/subashgnanavel" class="underline">LinkedIn</a> • <a href="https://github.com/Subashgnanavel" class="underline">GitHub</a></li>
+      </ul>
+    </section>
+
+    <footer class="text-center text-xs text-slate-400">© 2025 Subash Gnanavel — Built with HTML & Tailwind</footer>
+  </div>
+</body>
+</html>
